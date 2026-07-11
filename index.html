@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skyline — Weather</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  
+
+  <div class="app">
+    <div class="curr_cond">Current conditions</div>
+    <h1>Skyline</h1>
+
+    <form id="searchForm">
+      <input type="text" id="cityInput" placeholder="Search a city…" autocomplete="off" />
+      <button type="submit">Search</button>
+    </form>
+
+    <div class="status" id="status"></div>
+
+    <div class="card" id="card">
+      <div class="place" id="place">— <span id="country"></span></div>
+          <div class="now">
+            <div class="icon" id="icon">☀️</div>
+          <div class="temp" id="temp">--<sup>°C</sup></div>
+      </div>
+      <div class="desc" id="desc">—</div>
+
+      <div class="grid">
+        <div class="stat">
+          <div class="label">Feels like</div>
+          <div class="value" id="feels">--°</div>
+        </div>
+        <div class="stat">
+          <div class="label">Humidity</div>
+          <div class="value" id="humidity">--%</div>
+        </div>
+        <div class="stat">
+          <div class="label">Wind</div>
+          <div class="value" id="wind">-- km/h</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hint">Or <button type="button" id="locateBtn">use my location</button></div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+  
